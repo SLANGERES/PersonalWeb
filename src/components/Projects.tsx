@@ -69,28 +69,38 @@ const Projects = () => {
 
   return (
     <section className="mb-16">
-      <h2 className="text-xl font-mono font-semibold mb-8">Projects</h2>
+      <div className="flex items-center justify-between mb-8 pb-2 border-b border-border/50">
+        <h2 className="text-xl font-mono font-semibold flex items-center gap-2">
+          <span className="text-emerald-500 font-normal">~/</span>deployed-systems
+        </h2>
+        <span className="text-xs font-mono text-muted-foreground/80">
+          ls -la ./projects
+        </span>
+      </div>
       
       <div className="space-y-8">
         {projects.map((project, index) => (
-          <div key={index} className="border-l-2 border-muted pl-4">
+          <div key={index} className="border-l-2 border-muted hover:border-emerald-500/60 transition-colors pl-4 group">
             <div className="mb-2">
-              <h3 className="font-mono font-medium text-lg mb-1">
-                <a 
-                  href={project.link} 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="hover:underline text-blue-600"
-                >
-                  {project.title}
-                </a>
-              </h3>
-              <p className="text-xs text-muted-foreground font-mono uppercase tracking-wide">
-                {project.period}
-              </p>
+              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                <h3 className="font-mono font-medium text-lg">
+                  <a 
+                    href={project.link} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="hover:text-emerald-400 text-foreground transition-colors inline-flex items-center gap-1.5"
+                  >
+                    <span>{project.title}</span>
+                    <span className="text-xs text-muted-foreground font-mono opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all">↗</span>
+                  </a>
+                </h3>
+                <span className="text-xs text-muted-foreground font-mono">
+                  [{project.period}]
+                </span>
+              </div>
             </div>
             
-            <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
+            <p className="text-sm text-muted-foreground mb-3 leading-relaxed font-mono">
               {project.description}
             </p>
             
@@ -98,7 +108,7 @@ const Projects = () => {
               {project.tech.map((tech, techIndex) => (
                 <span 
                   key={techIndex} 
-                  className="text-xs font-mono bg-muted px-2 py-1 rounded"
+                  className="text-xs font-mono bg-muted/50 text-foreground/80 border border-border/40 px-2 py-0.5 rounded hover:border-emerald-500/30 transition-colors"
                 >
                   {tech}
                 </span>

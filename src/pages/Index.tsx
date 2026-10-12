@@ -1,6 +1,7 @@
 
 import React from 'react';
 import Header from '@/components/Header';
+import Terminal from '@/components/Terminal';
 import Skills from '@/components/Skills';
 import Projects from '@/components/Projects';
 import Experience from '@/components/Experience';
@@ -12,17 +13,22 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <div className="max-w-4xl mx-auto px-6 py-16">
         <Header />
+        <Terminal />
+        <Experience />
         <Skills />
         <Projects />
-        <Experience/>
-        <Socials/>
+        <Socials />
 
         
-        <footer className="mt-16 pt-8 border-t border-muted">
-          <div className="text-center">
-            <p className="text-xs font-mono text-muted-foreground uppercase tracking-wide">
-              Slangres
-            </p>
+        <footer className="mt-20 pt-8 border-t border-border/50">
+          <div className="flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-muted-foreground/70 gap-2">
+            <div className="flex items-center gap-2">
+              <span className="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span>HTTP/2.0 200 OK • ALL SYSTEMS OPERATIONAL</span>
+            </div>
+            <div>
+              <span>slangeres@portfolio:~$ exit 0</span>
+            </div>
           </div>
         </footer>
       </div>

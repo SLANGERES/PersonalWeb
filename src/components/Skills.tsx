@@ -5,39 +5,47 @@ const Skills = () => {
   const skillCategories = [
     {
       title: "Languages",
-      skills: ["Go", "JavaScript", "TypeScript", "Python", "SQL"]
+      skills: ["Python", "TypeScript", "JavaScript", "Go", "Java", "SQL"]
     },
     {
-      title: "Backend", 
-      skills: ["Node.js", "Express", "REST APIs", "GraphQL", "gRPC"]
+      title: "Backend & APIs", 
+      skills: ["FastAPI", "Fastify", "Node.js", "Spring Boot", "REST APIs", "JWT", "OAuth 2.0"]
     },
     {
-      title: "Databases",
-      skills: ["PostgreSQL", "MongoDB", "Redis", "MySQL"]
+      title: "Data & Databases",
+      skills: ["PostgreSQL", "Redis", "MySQL", "MongoDB", "Elasticsearch"]
     },
     {
-      title: "Infrastructure",
-      skills: ["Docker", "Kubernetes", "AWS", "CI/CD", "Linux"]
+      title: "Infra & Distributed",
+      skills: ["AWS (EC2, S3, SQS)", "Docker", "RabbitMQ", "Redis Streams", "Nginx", "Linux", "Grafana"]
     }
   ];
 
   return (
     <section className="mb-16">
-      <h2 className="text-xl font-mono font-semibold mb-8">Skills</h2>
+      <div className="flex items-center justify-between mb-8 pb-2 border-b border-border/50">
+        <h2 className="text-xl font-mono font-semibold flex items-center gap-2">
+          <span className="text-emerald-500 font-normal">~/</span>tech-stack
+        </h2>
+        <span className="text-xs font-mono text-muted-foreground/80">
+          cat system.config
+        </span>
+      </div>
       
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {skillCategories.map((category, index) => (
-          <div key={index}>
-            <h3 className="font-mono font-medium mb-3 text-sm uppercase tracking-wide">
-              {category.title}
+          <div key={index} className="p-3.5 rounded-md border border-border/60 bg-card/30 hover:border-emerald-500/30 transition-all">
+            <h3 className="font-mono font-semibold mb-3 text-xs tracking-wide text-emerald-400 flex items-center gap-1.5 uppercase">
+              <span className="text-muted-foreground font-normal">#</span> {category.title}
             </h3>
-            <div className="space-y-1">
+            <div className="space-y-1.5">
               {category.skills.map((skill, skillIndex) => (
                 <div 
                   key={skillIndex}
-                  className="text-sm text-muted-foreground font-mono"
+                  className="text-xs text-muted-foreground hover:text-foreground font-mono flex items-center gap-2 transition-colors"
                 >
-                  {skill}
+                  <span className="text-emerald-500/60 text-[10px]">➜</span>
+                  <span>{skill}</span>
                 </div>
               ))}
             </div>
