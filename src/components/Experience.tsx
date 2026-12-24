@@ -13,17 +13,30 @@ const Experience = () => {
 
   const experiences: ExperienceItem[] = [
     {
+      role: "Software Developer",
+      company: "WAL-L by WProjects",
+      location: "India",
+      period: "Oct 2026 – Present",
+      highlights: [
+        "Built 50+ REST API endpoints for a project-management platform, delivering project creation and assignment, employee management, reporting, activity logs, notes, file uploads and PDF generation with authentication, RBAC and project-level access controls.",
+        "Completed a MongoDB-to-PostgreSQL migration using Python migration scripts and SQL validation, transferring 200+ user records and 500+ project records while preserving legacy IDs, user-project-manager relationships and referential integrity.",
+        "Migrated approximately 2 TB of PDFs, internal documents and media assets between AWS S3 buckets as part of the completed platform data migration.",
+        "Optimized PostgreSQL queries and transactions; used Docker, Redis and Linux for service operations. Monitored CPU and resource utilization and managed alerts with Prometheus and Grafana; load-tested both platforms with Apache JMeter at 100+ concurrent users."
+      ],
+      tech: ["PostgreSQL", "MongoDB", "Python", "Redis", "AWS S3", "Docker", "Linux", "Prometheus", "Grafana", "Apache JMeter", "REST API", "RBAC"]
+    },
+    {
       role: "Backend Developer",
       company: "SoTrue",
       location: "Delhi, India",
       period: "July 2025 – Aug 2026",
       highlights: [
-        "Engineered 20+ REST APIs using Node.js (Fastify), TypeScript, PostgreSQL, Redis, and AWS for content, user, collection, and engagement workflows across a production content platform.",
-        "Designed asynchronous processing with Redis Streams and Amazon SQS, handling 10K+ background events across notifications, content processing, and user activity workflows while keeping heavy workloads off synchronous API requests.",
-        "Developed Python workers for video transcoding, analytics, and scheduled workloads using FFmpeg, Redis, and PostgreSQL; benchmarked API workloads at 100+ concurrent requests while maintaining stable response times under sustained load.",
-        "Managed 5+ production services across AWS EC2, Nginx, Linux, SSL, Docker, and monitoring infrastructure, improving deployment consistency and reducing manual production operations."
+        "Built the backend and admin dashboard from scratch, delivering 40+ REST API endpoints with Node.js (Fastify), TypeScript, PostgreSQL, Prisma and Redis for a social OTT platform serving 2,000+ registered users and 1,000+ monthly active users.",
+        "Designed asynchronous event workflows with Redis Streams and Amazon SQS for notifications, content processing and engagement, moving background workloads off synchronous API requests.",
+        "Developed Python/FFmpeg video-transcoding workers that processed 3,000+ videos into 4K, 2K, 1080p and 720p renditions, with HLS storage and delivery through AWS S3 and CloudFront.",
+        "Implemented the Shows-Segments-Slices content model, watch-progress and engagement workflows, and server-side ad insertion for pre-roll, mid-roll and post-roll ads; managed AWS EC2, Docker, Nginx and production monitoring. Load-tested the platform with Apache JMeter at 100+ concurrent users."
       ],
-      tech: ["Node.js", "Fastify", "TypeScript", "PostgreSQL", "Redis Streams", "AWS SQS", "AWS EC2", "Docker", "FFmpeg", "Python"]
+      tech: ["Node.js", "Fastify", "TypeScript", "PostgreSQL", "Prisma", "Redis", "Redis Streams", "Amazon SQS", "Python", "FFmpeg", "AWS S3", "CloudFront", "AWS EC2", "Docker", "Nginx", "Apache JMeter"]
     },
     {
       role: "Software Engineer Intern",

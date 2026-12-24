@@ -8,16 +8,20 @@ const Skills = () => {
       skills: ["Python", "TypeScript", "JavaScript", "Go", "Java", "SQL"]
     },
     {
-      title: "Backend & APIs", 
-      skills: ["FastAPI", "Fastify", "Node.js", "Spring Boot", "REST APIs", "JWT", "OAuth 2.0"]
+      title: "Backend & APIs",
+      skills: ["Node.js", "Fastify", "Express.js", "FastAPI", "Spring Boot", "REST API Design"]
     },
     {
-      title: "Data & Databases",
-      skills: ["PostgreSQL", "Redis", "MySQL", "MongoDB", "Elasticsearch"]
+      title: "Databases & Messaging",
+      skills: ["PostgreSQL", "MongoDB", "Redis", "Prisma", "Redis Streams", "RabbitMQ", "Amazon SQS", "FCM"]
     },
     {
-      title: "Infra & Distributed",
-      skills: ["AWS (EC2, S3, SQS)", "Docker", "RabbitMQ", "Redis Streams", "Nginx", "Linux", "Grafana"]
+      title: "Cloud & DevOps",
+      skills: ["AWS EC2", "AWS S3", "CloudFront", "Docker", "Linux", "Nginx"]
+    },
+    {
+      title: "Data & Observability",
+      skills: ["FFmpeg", "Prometheus", "Grafana", "Elasticsearch", "Kibana", "Apache JMeter"]
     }
   ];
 
@@ -32,7 +36,7 @@ const Skills = () => {
         </span>
       </div>
       
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {skillCategories.map((category, index) => (
           <div key={index} className="p-3.5 rounded-md border border-border/60 bg-card/30 hover:border-emerald-500/30 transition-all">
             <h3 className="font-mono font-semibold mb-3 text-xs tracking-wide text-emerald-400 flex items-center gap-1.5 uppercase">

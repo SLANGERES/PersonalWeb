@@ -79,22 +79,29 @@ const Terminal = () => {
           </p>
         </div>
       );
-    } else if (lower === 'experience' || lower.includes('work') || lower.includes('job') || lower.includes('sotrue') || lower.includes('steller')) {
+    } else if (lower === 'experience' || lower.includes('work') || lower.includes('job') || lower.includes('wal') || lower.includes('sotrue') || lower.includes('steller')) {
       response = (
         <div className="text-xs space-y-2 text-muted-foreground font-mono">
           <div>
+            <span className="text-emerald-400 font-semibold">Software Developer @ WAL-L by WProjects</span> <span className="text-muted-foreground/70">(Oct 2026 – Present)</span>
+            <p className="text-foreground/90 pl-2">
+              • Built 50+ REST API endpoints for project management with RBAC &amp; PDF generation.<br/>
+              • Completed MongoDB-to-PostgreSQL migration (200+ users, 500+ projects) &amp; ~2 TB AWS S3 migration.<br/>
+              • Monitored systems with Prometheus &amp; Grafana; load-tested at 100+ concurrent users with JMeter.
+            </p>
+          </div>
+          <div>
             <span className="text-emerald-400 font-semibold">Backend Developer @ SoTrue</span> <span className="text-muted-foreground/70">(July 2025 – Aug 2026)</span>
             <p className="text-foreground/90 pl-2">
-              • Engineered 20+ Fastify REST APIs with PostgreSQL, Redis & AWS.<br/>
-              • Built Redis Streams + SQS pipelines handling 10K+ events.<br/>
-              • Developed Python transcoding & analytics workers benchmarking 100+ concurrent requests.<br/>
-              • Managed 5+ production services across AWS EC2, Nginx, Docker, Linux.
+              • Built backend &amp; admin dashboard from scratch (40+ Fastify REST APIs, Prisma, PostgreSQL, Redis) for 2,000+ users.<br/>
+              • Built Redis Streams + SQS event workflows and Python/FFmpeg workers (3,000+ videos, HLS via S3 &amp; CloudFront).<br/>
+              • Managed AWS EC2, Docker, Nginx, server-side ad insertion, and JMeter load testing at 100+ concurrent users.
             </p>
           </div>
           <div>
             <span className="text-emerald-400 font-semibold">SWE Intern @ Steller Byte Technology</span> <span className="text-muted-foreground/70">(Jan 2025 – Jun 2025)</span>
             <p className="text-foreground/90 pl-2">
-              • Built 15+ FastAPI & Go Gin REST endpoints with Redis, AWS S3 & PostgreSQL.
+              • Built 15+ FastAPI &amp; Go Gin REST endpoints with Redis, AWS S3 &amp; PostgreSQL.
             </p>
           </div>
         </div>
@@ -102,29 +109,31 @@ const Terminal = () => {
     } else if (lower === 'skills' || lower.includes('stack') || lower.includes('languages')) {
       response = (
         <div className="text-xs space-y-1 text-muted-foreground font-mono">
-          <p><span className="text-emerald-400">Languages:</span> Python, Go, TypeScript, JavaScript, SQL, Java</p>
-          <p><span className="text-emerald-400">Backend:</span> FastAPI, Fastify, Node.js, Spring Boot, REST, JWT</p>
-          <p><span className="text-emerald-400">Databases:</span> PostgreSQL, Redis, Elasticsearch, MySQL, MongoDB</p>
-          <p><span className="text-emerald-400">Distributed & Infra:</span> AWS (EC2, S3, SQS), Docker, RabbitMQ, Redis Streams, Nginx, Linux</p>
+          <p><span className="text-emerald-400">Languages:</span> Python, TypeScript, JavaScript, Go, Java, SQL</p>
+          <p><span className="text-emerald-400">Backend &amp; APIs:</span> Node.js, Fastify, Express.js, FastAPI, Spring Boot, REST API Design</p>
+          <p><span className="text-emerald-400">Databases &amp; Messaging:</span> PostgreSQL, MongoDB, Redis, Prisma, Redis Streams, RabbitMQ, Amazon SQS, FCM</p>
+          <p><span className="text-emerald-400">Cloud &amp; DevOps:</span> AWS EC2, AWS S3, CloudFront, Docker, Linux, Nginx</p>
+          <p><span className="text-emerald-400">Data &amp; Observability:</span> FFmpeg, Prometheus, Grafana, Elasticsearch, Kibana, Apache JMeter</p>
         </div>
       );
     } else if (lower === 'infra' || lower === 'infrastructure' || lower.includes('devops') || lower.includes('cloud') || lower.includes('aws')) {
       response = (
         <div className="text-xs space-y-1 text-muted-foreground font-mono">
-          <p className="text-emerald-400 font-medium">Cloud & Infrastructure Experience:</p>
-          <p>• AWS: EC2 instances, S3 storage buckets, Amazon SQS queues.</p>
-          <p>• Containerization: Docker multi-stage images & Docker Compose microservice orchestration.</p>
-          <p>• Web servers & reverse proxy: Nginx, SSL termination, rate-limiting.</p>
-          <p>• Reliability: Prometheus metrics & Grafana monitoring dashboards.</p>
+          <p className="text-emerald-400 font-medium">Cloud &amp; Infrastructure Experience:</p>
+          <p>• AWS: EC2 instances, S3 storage buckets (~2 TB data migration), CloudFront CDN, Amazon SQS queues.</p>
+          <p>• Containerization: Docker multi-stage images &amp; Docker Compose microservice orchestration.</p>
+          <p>• Web servers &amp; reverse proxy: Nginx, SSL termination, rate-limiting.</p>
+          <p>• Reliability: Prometheus metrics, Grafana alerting dashboards &amp; Apache JMeter load testing.</p>
         </div>
       );
     } else if (lower === 'data' || lower.includes('data engineering') || lower.includes('pipeline') || lower.includes('stream')) {
       response = (
         <div className="text-xs space-y-1 text-muted-foreground font-mono">
-          <p className="text-emerald-400 font-medium">Data Engineering & Distributed Streaming:</p>
-          <p>• Event pipelines using Redis Streams and Amazon SQS (10K+ events processed asynchronously).</p>
-          <p>• Centralized log ingestion pipeline with Elasticsearch, Kibana, RabbitMQ, Go & Python.</p>
-          <p>• Heavy media & video transcoding workers using FFmpeg, Redis & PostgreSQL.</p>
+          <p className="text-emerald-400 font-medium">Data Engineering &amp; Distributed Streaming:</p>
+          <p>• MongoDB-to-PostgreSQL &amp; ~2 TB AWS S3 migrations with Python scripts and SQL validation.</p>
+          <p>• Event pipelines using Redis Streams, RabbitMQ, and Amazon SQS.</p>
+          <p>• Centralized log ingestion pipeline with Elasticsearch, Kibana, RabbitMQ, Go &amp; Python.</p>
+          <p>• Python/FFmpeg video-transcoding workers processing 3,000+ videos into 4K/2K/1080p/720p HLS.</p>
         </div>
       );
     } else if (lower === 'projects' || lower.includes('project')) {

@@ -1,27 +1,41 @@
 import React from 'react';
 
 const Projects = () => {
-  const projects = [
+  interface ProjectItem {
+    title: string;
+    description: string;
+    period?: string;
+    tech: string[];
+    link: string;
+  }
+
+  const projects: ProjectItem[] = [
     {
-      "title": "Service Discovery System",
-      "description": "Developed a lightweight service discovery system in Go for microservices architecture, enabling dynamic service registration, health checks, and lookup for seamless inter-service communication without manual configuration.",
-      "period": "Sep 2025 - Sep 2025",
-      "tech": ["Go", "Microservices", "gRPC", "HTTP", "Docker"],
-      "link": "https://github.com/SLANGERES/Service-Discovery"
+      title: "Mother's Kitchen – Cloud Kitchen Platform",
+      description: "Engineered a cloud-kitchen frontend with React.js and backend with Java Spring Boot and REST APIs across operational domains including orders, menus, users, administration, staff, and delivery workflows. Implemented RabbitMQ-based asynchronous order processing, optimized PostgreSQL queries, and integrated SMTP notifications for automated order confirmations and operational updates.",
+      tech: ["Spring Boot", "RabbitMQ", "PostgreSQL", "React.js", "Java", "SMTP"],
+      link: "https://motherskitchen.se"
     },
     {
-      "title": "CQRS Blogging Application",
-      "description": "Implemented a blogging platform in Go using the CQRS pattern, separating read and write models for scalability and performance. Features include post creation, updates, queries, and event-driven consistency across services.",
-      "period": "Sep 2025 - Sep 2025",
-      "tech": ["Go", "CQRS", "PostgreSQL", "AWS", "Docker", "Event Sourcing"],
-      "link": "https://github.com/SLANGERES/Blogging_App"
+      title: "Service Discovery System",
+      description: "Developed a lightweight service discovery system in Go for microservices architecture, enabling dynamic service registration, health checks, and lookup for seamless inter-service communication without manual configuration.",
+      period: "Sep 2025 - Sep 2025",
+      tech: ["Go", "Microservices", "gRPC", "HTTP", "Docker"],
+      link: "https://github.com/SLANGERES/Service-Discovery"
     },
     {
-      "title": "Centralized Logging Pipeline",
-      "description": "Built a centralized logging pipeline using Go and Python, integrated with the ELK stack (Elasticsearch, Logstash, Kibana) and RabbitMQ for log collection, processing, and real-time visualization. Orchestrated using Docker Compose for seamless local deployment.",
-      "period": "Aug 2025 - Aug 2025",
-      "tech": ["Go", "Python", "Elasticsearch", "Kibana", "Logstash", "Docker Compose", "RabbitMQ"],
-      "link": "https://github.com/SLANGERES/Logging-Pipeline"
+      title: "CQRS Blogging Application",
+      description: "Implemented a blogging platform in Go using the CQRS pattern, separating read and write models for scalability and performance. Features include post creation, updates, queries, and event-driven consistency across services.",
+      period: "Sep 2025 - Sep 2025",
+      tech: ["Go", "CQRS", "PostgreSQL", "AWS", "Docker", "Event Sourcing"],
+      link: "https://github.com/SLANGERES/Blogging_App"
+    },
+    {
+      title: "Distributed Logging Pipeline",
+      description: "Architected a distributed log-ingestion pipeline using Python, Go, RabbitMQ, and Docker to aggregate structured logs from multiple services into Elasticsearch, with centralized indexing and Kibana dashboards for searchable logs and faster failure investigation.",
+      period: "Aug 2025 - Aug 2025",
+      tech: ["Python", "Go", "Elasticsearch", "Kibana", "RabbitMQ", "Docker"],
+      link: "https://github.com/SLANGERES/Logging-Pipeline"
     },
     {
       "title": "Appointment Management System",
@@ -94,9 +108,11 @@ const Projects = () => {
                     <span className="text-xs text-muted-foreground font-mono opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all">↗</span>
                   </a>
                 </h3>
-                <span className="text-xs text-muted-foreground font-mono">
-                  [{project.period}]
-                </span>
+                {project.period && (
+                  <span className="text-xs text-muted-foreground font-mono">
+                    [{project.period}]
+                  </span>
+                )}
               </div>
             </div>
             
